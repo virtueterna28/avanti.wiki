@@ -13,23 +13,63 @@ Boarschar Avanti adalah organisi suporter SMA AR ROHMAH PUTRA. Boarschar Avanti 
 gambar di sebelah kanan : 
 
 2.	Struktur Keanggotaan (Kader Mujahid Fisabilillah)
--	Pengurus Inti
-ketua : 
+
+ketua umum : Abdul Aziz Abiyyu
 Foto :
 Nama Instagram : 
 Link Instagram : 
 
-Wakil :
+ketua Koordinator : Ahmad Dzakwan Alify
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Sekertaris : 
+Sekretaris : Ilham Bintang yuar
 Foto : 
 Nama Instagram :
+Link Instagram :
+
+Bendahara : Liwa El Nashr Mubarok
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Ketua Divisi Korlap : Arsyad Fajri Risam R.
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Ketua divisi Perkusi : Daris Irsyad
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Ketua divisi kreatif : M. Abiyyu Dhafran
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Ketua Divisi Konseptor : M. Denzel Abrisam
+Foto : 
+Nama Instagram : 
 Link Instagram : 
 
 
+Ketua divisi Giant Flag : Hamzah Fauzan Aziz
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Capo 1 : Abdul Aziz Abiyyu
+Foto : 
+Nama Instagram : 
+Link Instagram :  
+
+
+Capo 2 : M Dhaif Khusyu' Nur Hakim
+Foto : 
+Nama Instagram : 
+Link Instagram :  
 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas Boarschar Avanti yaitu hitam dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti  “Hubungi Kami”
 warnai header dengan warna biru #233686 
