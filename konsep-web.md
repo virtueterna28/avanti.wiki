@@ -1,8 +1,12 @@
 Buatkan sebuah website modern, elegan, dan informatif untuk " Boarschar Avanti ", sebuah Organisasi Suporter di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Boarschar Avanti, 
 buat image slider di bagian home page bagian header dengan image berikut : 
 
-
-
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2650.jpg?raw=true
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2633.jpg?raw=true
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2470.jpg?raw=true
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2460.jpg?raw=true
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2458.jpg?raw=true
+https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2426.jpg?raw=true
 
 logo Boarschar Avanti : https://github.com/virtueterna28/avanti/blob/main/Avanti.jpg?raw=true
 
@@ -10,7 +14,7 @@ Tampilkan bagian-bagian berikut di halaman utama:
 
 1.	Tentang Boarschar Avanti
 Boarschar Avanti adalah organisi suporter SMA AR ROHMAH PUTRA. Boarschar Avanti dibentuk sebagai wadah bagi para santri untuk mendukung sekolah kebanggan diseluruh ajang kompetisi baik itu lomba futsal, basket, voli dll. Organisasi ini juga menjadi tempat untuk meningkatkan solidaritas seluruh santri dan tempat untuk mempererat tali silaturahmi. Boarschar Avanti merupakan bukti kesetiaan para santri dalam mendukung Ar rohmah.
-gambar di sebelah kanan : 
+gambar di sebelah kanan : https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2633.jpg?raw=true
 
 2.	Struktur Keanggotaan (Kader Mujahid Fisabilillah)
 
