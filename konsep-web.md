@@ -15,61 +15,61 @@ gambar di sebelah kanan :
 2.	Struktur Keanggotaan (Kader Mujahid Fisabilillah)
 
 ketua umum : Abdul Aziz Abiyyu
-Foto :
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @abdllazz__
+Link Instagram : https://www.instagram.com/abdllazz__/
 
 ketua Koordinator : Ahmad Dzakwan Alify
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @alifyzyyin_
+Link Instagram : https://www.instagram.com/alifyzyyin_/
 
 Sekretaris : Ilham Bintang yuar
-Foto : 
-Nama Instagram :
-Link Instagram :
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9243.jpg?raw=true
+Nama Instagram :@bintangyuarrrr
+Link Instagram :https://www.instagram.com/bintangyuarrrr/
 
 Bendahara : Liwa El Nashr Mubarok
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04249.jpg?raw=true
+Nama Instagram : @liwaael_
+Link Instagram : https://www.instagram.com/liwaael_/
 
 Ketua Divisi Korlap : Arsyad Fajri Risam R.
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @arsyadd.f
+Link Instagram : https://www.instagram.com/arsyadd.f/
 
 Ketua divisi Perkusi : Daris Irsyad
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9190.jpg?raw=true
+Nama Instagram : @darsirsyd_
+Link Instagram : https://www.instagram.com/darsirsyd_/
 
 Ketua divisi kreatif : M. Abiyyu Dhafran
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9261.jpg?raw=true
+Nama Instagram : @biyu.dhfrn
+Link Instagram : https://www.instagram.com/biyu.dhfrn/
 
 Ketua Divisi Konseptor : M. Denzel Abrisam
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05336.jpg?raw=true
+Nama Instagram : @dennnnz._
+Link Instagram : https://www.instagram.com/dennnnz._/
 
 
 Ketua divisi Giant Flag : Hamzah Fauzan Aziz
-Foto : 
-Nama Instagram : 
-Link Instagram : 
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @hamzahfaziz
+Link Instagram : https://www.instagram.com/hamzahfaziz/
 
 Capo 1 : Abdul Aziz Abiyyu
-Foto : 
-Nama Instagram : 
-Link Instagram :  
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @abdllazz__
+Link Instagram : https://www.instagram.com/abdllazz__/
 
 
 Capo 2 : M Dhaif Khusyu' Nur Hakim
-Foto : 
-Nama Instagram : 
-Link Instagram :  
+Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05199.jpg?raw=true
+Nama Instagram : @dhaiif._
+Link Instagram : https://www.instagram.com/dhaiif._/
 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas Boarschar Avanti yaitu hitam dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti  “Hubungi Kami”
 warnai header dengan warna biru #233686 
