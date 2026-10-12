@@ -1,4 +1,4 @@
-Buatkan sebuah website modern, elegan, dan informatif untuk " Boarschar Avanti ", sebuah Organisasi Suporter di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Boarschar Avanti, 
+////sebuah website modern, elegan, dan informatif untuk " Boarschar Avanti ", sebuah Organisasi Suporter di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Boarschar Avanti, 
 buat image slider di bagian home page bagian header dengan image berikut : 
 
 https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2650.jpg?raw=true
